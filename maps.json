@@ -3,6 +3,10 @@
   "id": 1000000,
   "kind": "minimap"
  },
+ "Ant Tunnel Park": {
+  "id": 105070001,
+  "kind": "minimap"
+ },
  "Bowman Instructional School": {
   "id": 100000201,
   "kind": "minimap"
@@ -39,12 +43,20 @@
   "id": 101000300,
   "kind": "minimap"
  },
+ "Excavation Site <Camp>": {
+  "id": 101030104,
+  "kind": "minimap"
+ },
  "Florina Beach": {
   "id": 110000000,
   "kind": "minimap"
  },
  "Free Market Entrance": {
   "id": 910000000,
+  "kind": "minimap"
+ },
+ "Happyville": {
+  "id": 209000000,
   "kind": "minimap"
  },
  "Henesys": {
@@ -55,12 +67,20 @@
   "id": 106010100,
   "kind": "minimap"
  },
+ "Henesys Hair Salon": {
+  "id": 100000104,
+  "kind": "minimap"
+ },
  "Henesys Market": {
   "id": 100000100,
   "kind": "minimap"
  },
  "Henesys Park": {
   "id": 100000200,
+  "kind": "minimap"
+ },
+ "Henesys Plastic Surgery": {
+  "id": 100000103,
   "kind": "minimap"
  },
  "Henesys Townstreet": {
@@ -133,6 +153,14 @@
  },
  "Perion Department Store": {
   "id": 102000002,
+  "kind": "minimap"
+ },
+ "Pet-Walking Road": {
+  "id": 100000202,
+  "kind": "minimap"
+ },
+ "Shortcut": {
+  "id": 910010100,
   "kind": "minimap"
  },
  "Sleepywood": {

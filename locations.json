@@ -53,24 +53,14 @@
     "spawns": 16
    },
    {
-    "area": "Hidden Street",
-    "map": "The Breathing Rock",
-    "spawns": 12
-   },
-   {
-    "area": "Victoria Road",
-    "map": "The Entrance of Golem's Temple",
-    "spawns": 12
-   },
-   {
     "area": "Warning Street",
     "map": "The Road to the Dungeon",
     "spawns": 11
    },
    {
     "area": "Victoria Road",
-    "map": "Golem's Temple I",
-    "spawns": 7
+    "map": "The Entrance of Golem's Temple",
+    "spawns": 10
    },
    {
     "area": "Victoria Road",
@@ -78,8 +68,18 @@
     "spawns": 7
    },
    {
+    "area": "Victoria Road",
+    "map": "Golem's Temple I",
+    "spawns": 6
+   },
+   {
     "area": "Warning Street",
     "map": "Henesys Dungeon Entrance",
+    "spawns": 5
+   },
+   {
+    "area": "Hidden Street",
+    "map": "The Breathing Rock",
     "spawns": 5
    },
    {
@@ -169,10 +169,20 @@
     "area": "Florina Road",
     "map": "Hot Sand",
     "spawns": 13
+   },
+   {
+    "area": "Hidden Street",
+    "map": "Scorching Sand",
+    "spawns": 9
+   },
+   {
+    "area": "Hidden Street",
+    "map": "The King's Sandbar",
+    "spawns": 9
    }
   ],
   "route": "Lorang and Clang is 3 maps from Florina Beach (Florina Beach → A Look-Out Shed Around the Beach → Lorang Lorang → Lorang and Clang).",
-  "totalMaps": 3
+  "totalMaps": 5
  },
  "Cold Eye": {
   "maps": [
@@ -193,16 +203,6 @@
    },
    {
     "area": "Dungeon",
-    "map": "Drake's Meal Table",
-    "spawns": 22
-   },
-   {
-    "area": "Dungeon",
-    "map": "Wild Kargo's Area",
-    "spawns": 17
-   },
-   {
-    "area": "Dungeon",
     "map": "Sanctuary Entrance II",
     "spawns": 15
    },
@@ -210,6 +210,16 @@
     "area": "Dungeon",
     "map": "Sanctuary Entrance I",
     "spawns": 13
+   },
+   {
+    "area": "Dungeon",
+    "map": "Drake's Meal Table",
+    "spawns": 9
+   },
+   {
+    "area": "Dungeon",
+    "map": "Wild Kargo's Area",
+    "spawns": 9
    },
    {
     "area": "Dungeon",
@@ -225,7 +235,7 @@
    {
     "area": "Victoria Road",
     "map": "Remains <Cliff>",
-    "spawns": 14
+    "spawns": 12
    },
    {
     "area": "Victoria Road",
@@ -241,7 +251,7 @@
    {
     "area": "Victoria Road",
     "map": "East Rocky Mountain VII",
-    "spawns": 22
+    "spawns": 20
    },
    {
     "area": "Hidden Street",
@@ -251,7 +261,7 @@
    {
     "area": "Hidden Street",
     "map": "Dangerous Valley II",
-    "spawns": 5
+    "spawns": 3
    }
   ],
   "route": "East Rocky Mountain VII is 8 maps from Perion (Perion → Perion Street Corner → East Rocky Mountain I → East Rocky Mountain II → East Rocky Mountain III → East Rocky Mountain IV → East Rocky Mountain V → East Rocky Mountain VI → East Rocky Mountain VII).",
@@ -262,12 +272,12 @@
    {
     "area": "Warning Street",
     "map": "Dangerous Croko II",
-    "spawns": 24
+    "spawns": 34
    },
    {
     "area": "Warning Street",
     "map": "Dangerous Croko I",
-    "spawns": 6
+    "spawns": 15
    }
   ],
   "route": "Dangerous Croko II is 4 maps from Sleepywood (Sleepywood → Swampy Land in a Deep Forest → Deep Forest → Damp Tree-Forest → Dangerous Croko II).",
@@ -275,11 +285,6 @@
  },
  "Curse Eye": {
   "maps": [
-   {
-    "area": "Dungeon",
-    "map": "Sleepy Dungeon V",
-    "spawns": 23
-   },
    {
     "area": "Victoria Road",
     "map": "Tree Dungeon, Forest Up North IX",
@@ -289,11 +294,6 @@
     "area": "Dungeon",
     "map": "Hunting Ground in the Deep Forest II",
     "spawns": 20
-   },
-   {
-    "area": "Dungeon",
-    "map": "Sleepy Dungeon III",
-    "spawns": 19
    },
    {
     "area": "Victoria Road",
@@ -314,10 +314,20 @@
     "area": "Victoria Road",
     "map": "Tree Dungeon, Forest Up North VII",
     "spawns": 13
+   },
+   {
+    "area": "Dungeon",
+    "map": "Hunting Ground in the Deep Forest I",
+    "spawns": 11
+   },
+   {
+    "area": "Shallow Passage",
+    "map": "Forgotten Entrance III",
+    "spawns": 11
    }
   ],
-  "route": "Sleepy Dungeon V is 5 maps from Sleepywood (Sleepywood → Sleepy Dungeon I → Sleepy Dungeon II → Sleepy Dungeon III → Sleepy Dungeon IV → Sleepy Dungeon V).",
-  "totalMaps": 13
+  "route": "Tree Dungeon, Forest Up North IX is 4 maps from Ellinia (Ellinia → The Field Up North of Ellinia → The Tree That Grew I → The Forest North of Ellinia → Tree Dungeon, Forest Up North IX).",
+  "totalMaps": 15
  },
  "Dark Axe Stump": {
   "maps": [
@@ -335,11 +345,6 @@
     "area": "Victoria Road",
     "map": "East Rocky Mountain VI",
     "spawns": 17
-   },
-   {
-    "area": "Victoria Road",
-    "map": "East Rocky Mountain VII",
-    "spawns": 15
    },
    {
     "area": "Warning Street",
@@ -360,6 +365,11 @@
     "area": "Warning Street",
     "map": "The Burnt Land II",
     "spawns": 12
+   },
+   {
+    "area": "Victoria Road",
+    "map": "Rocky Road III",
+    "spawns": 11
    }
   ],
   "route": "East Rocky Mountain V is 6 maps from Perion (Perion → Perion Street Corner → East Rocky Mountain I → East Rocky Mountain II → East Rocky Mountain III → East Rocky Mountain IV → East Rocky Mountain V).",
@@ -370,12 +380,12 @@
    {
     "area": "Dungeon",
     "map": "Sleepy Dungeon V",
-    "spawns": 19
+    "spawns": 21
    },
    {
     "area": "Dungeon",
     "map": "Sleepy Dungeon III",
-    "spawns": 9
+    "spawns": 13
    },
    {
     "area": "Dungeon",
@@ -437,7 +447,7 @@
    {
     "area": "Dungeon",
     "map": "Drake's Meal Table",
-    "spawns": 23
+    "spawns": 22
    },
    {
     "area": "Dungeon",
@@ -494,10 +504,15 @@
     "area": "Dungeon",
     "map": "Deep Ant Tunnel II",
     "spawns": 16
+   },
+   {
+    "area": "Deep Passage",
+    "map": "Decayed Tunnel I",
+    "spawns": 9
    }
   ],
   "route": "The Cave of Evil Eye III is 12 maps from Sleepywood (Sleepywood → Ant Tunnel I → Ant Tunnel II → Ant Tunnel III → Ant Tunnel IV → Dark Cave → Dangerous Steam → Deep Ant Tunnel I → Deep Ant Tunnel II → Ant Tunnel Park → The Cave of Evil Eye I → The Cave of Evil Eye II → The Cave of Evil Eye III).",
-  "totalMaps": 7
+  "totalMaps": 8
  },
  "Fire Boar": {
   "maps": [
@@ -522,11 +537,6 @@
     "spawns": 21
    },
    {
-    "area": "Victoria Road",
-    "map": "East Rocky Mountain VII",
-    "spawns": 20
-   },
-   {
     "area": "Warning Street",
     "map": "The Burnt Land II",
     "spawns": 19
@@ -535,6 +545,11 @@
     "area": "Warning Street",
     "map": "The Burnt Land I",
     "spawns": 18
+   },
+   {
+    "area": "Victoria Road",
+    "map": "East Rocky Mountain VII",
+    "spawns": 14
    },
    {
     "area": "Victoria Road",
@@ -705,64 +720,8 @@
   "route": "The Cursed Sanctuary is 23 maps from Sleepywood (Sleepywood → Ant Tunnel I → Ant Tunnel II → Ant Tunnel III → Ant Tunnel IV → Dark Cave → Dangerous Steam → Deep Ant Tunnel I → Deep Ant Tunnel II → Ant Tunnel Park → The Cave of Evil Eye I → The Cave of Evil Eye II → The Cave of Evil Eye III → The Cave of Evil Eye IV → Drake Hunting Ground → The Tunnel That Lost Light I → The Tunnel That Lost Light II → Another Entrance → Another Path → Sanctuary Entrance I → Sanctuary Entrance II → Sanctuary Entrance III → Sanctuary Entrance IV → The Cursed Sanctuary).",
   "totalMaps": 1
  },
- "Jr. Boogie 1": {
-  "maps": [
-   {
-    "area": "Dungeon",
-    "map": "Sleepy Dungeon V",
-    "spawns": 5
-   },
-   {
-    "area": "Hidden Street",
-    "map": "Land of Wild Boar",
-    "spawns": 3
-   },
-   {
-    "area": "Dungeon",
-    "map": "Sleepy Dungeon IV",
-    "spawns": 3
-   },
-   {
-    "area": "Line 3 Construction Site",
-    "map": "B2 <Subway Depot>",
-    "spawns": 1
-   },
-   {
-    "area": "Line 3 Construction Site",
-    "map": "B3 <Subway Depot>",
-    "spawns": 1
-   },
-   {
-    "area": "Victoria Road",
-    "map": "Parched Land",
-    "spawns": 1
-   },
-   {
-    "area": "Dungeon",
-    "map": "Hunting Ground in the Deep Forest I",
-    "spawns": 1
-   },
-   {
-    "area": "Dungeon",
-    "map": "Sleepy Dungeon III",
-    "spawns": 1
-   }
-  ],
-  "route": "Sleepy Dungeon V is 5 maps from Sleepywood (Sleepywood → Sleepy Dungeon I → Sleepy Dungeon II → Sleepy Dungeon III → Sleepy Dungeon IV → Sleepy Dungeon V).",
-  "totalMaps": 8
- },
  "Jr. Necki": {
   "maps": [
-   {
-    "area": "Warning Street",
-    "map": "Dangerous Croko I",
-    "spawns": 27
-   },
-   {
-    "area": "Warning Street",
-    "map": "Dangerous Croko II",
-    "spawns": 21
-   },
    {
     "area": "Warning Street",
     "map": "The Swamp of Despair III",
@@ -792,9 +751,19 @@
     "area": "Hidden Street",
     "map": "The Murky Swamp II",
     "spawns": 12
+   },
+   {
+    "area": "Dungeon",
+    "map": "Hunting Ground in the Deep Forest I",
+    "spawns": 11
+   },
+   {
+    "area": "Dungeon",
+    "map": "Damp Forest",
+    "spawns": 11
    }
   ],
-  "route": "Dangerous Croko I is 4 maps from Kerning City (Kerning City → The Swamp of Despair I → The Swamp of Despair II → The Swamp of Despair III → Dangerous Croko I).",
+  "route": "The Swamp of Despair III is 3 maps from Kerning City (Kerning City → The Swamp of Despair I → The Swamp of Despair II → The Swamp of Despair III).",
   "totalMaps": 21
  },
  "Jr. Wraith": {
@@ -828,6 +797,17 @@
   "route": "Line 2 <Area 1> is 4 maps from Kerning City (Kerning City → Subway Ticketing Booth → Line 1 <Area 1> → Transfer Area → Line 2 <Area 1>).",
   "totalMaps": 5
  },
+ "King Clang": {
+  "maps": [
+   {
+    "area": "Hidden Street",
+    "map": "The King's Sandbar",
+    "spawns": 1
+   }
+  ],
+  "route": "The King's Sandbar is 6 maps from Florina Beach (Florina Beach → A Look-Out Shed Around the Beach → Lorang Lorang → Lorang and Clang → Hot Sand → Scorching Sand → The King's Sandbar).",
+  "totalMaps": 1
+ },
  "Ligator": {
   "maps": [
    {
@@ -851,14 +831,14 @@
     "spawns": 17
    },
    {
-    "area": "Warning Street",
-    "map": "Dangerous Croko I",
-    "spawns": 14
-   },
-   {
     "area": "Hidden Street",
     "map": "The Murky Swamp II",
     "spawns": 14
+   },
+   {
+    "area": "Warning Street",
+    "map": "Dangerous Croko I",
+    "spawns": 13
    }
   ],
   "route": "The Swamp of Despair I is 1 map from Kerning City (Kerning City → The Swamp of Despair I).",
@@ -877,23 +857,33 @@
     "spawns": 35
    },
    {
+    "area": "Hidden Street",
+    "map": "Lorang Lorang Lorang",
+    "spawns": 21
+   },
+   {
     "area": "Florina Road",
     "map": "Lorang and Clang",
     "spawns": 18
    },
    {
     "area": "Hidden Street",
-    "map": "Lorang Lorang Lorang",
-    "spawns": 17
+    "map": "Scorching Sand",
+    "spawns": 9
    },
    {
     "area": "Florina Road",
     "map": "Clang and Lorang",
     "spawns": 8
+   },
+   {
+    "area": "Hidden Street",
+    "map": "The King's Sandbar",
+    "spawns": 5
    }
   ],
   "route": "A Look-Out Shed Around the Beach is 1 map from Florina Beach (Florina Beach → A Look-Out Shed Around the Beach).",
-  "totalMaps": 5
+  "totalMaps": 7
  },
  "Lupin": {
   "maps": [
@@ -906,11 +896,6 @@
     "area": "Florina Road",
     "map": "A Look-Out Shed Around the Beach",
     "spawns": 27
-   },
-   {
-    "area": "Dungeon",
-    "map": "Sleepy Dungeon V",
-    "spawns": 23
    },
    {
     "area": "Dungeon",
@@ -933,13 +918,18 @@
     "spawns": 12
    },
    {
-    "area": "Dungeon",
-    "map": "Sleepy Dungeon III",
-    "spawns": 12
+    "area": "Victoria Road",
+    "map": "Monkey Forest II",
+    "spawns": 10
+   },
+   {
+    "area": "Hidden Street",
+    "map": "Monkey Swamp II",
+    "spawns": 10
    }
   ],
   "route": "Monkey Swamp I is 5 maps from Sleepywood (Sleepywood → Swampy Land in a Deep Forest → Deep Forest → Damp Tree-Forest → Dangerous Croko II → Monkey Swamp I).",
-  "totalMaps": 22
+  "totalMaps": 23
  },
  "Malady": {
   "maps": [
@@ -1065,13 +1055,13 @@
    },
    {
     "area": "Victoria Road",
-    "map": "Camp 1",
-    "spawns": 5
+    "map": "Remains <Cliff>",
+    "spawns": 7
    },
    {
     "area": "Victoria Road",
-    "map": "Remains <Cliff>",
-    "spawns": 3
+    "map": "Camp 1",
+    "spawns": 5
    }
   ],
   "route": "Camp 3 is 14 maps from Ellinia (Ellinia → The Field Up North of Ellinia → The Tree That Grew I → The Forest North of Ellinia → East Domain of Perion → Rocky Road III → Excavation Site I → Excavation Site II → Excavation Site III → Excavation Site <Camp> → Remains <Tomb> I → Remains <Tomb> II → Remains <Tomb> III → Remains <Tomb> IV → Camp 3).",
@@ -1120,7 +1110,7 @@
     "spawns": 9
    }
   ],
-  "route": "Mushroom Garden is 3 maps from Henesys (Henesys → Henesys Hunting Ground I → A Hill West of Henesys → Mushroom Garden).",
+  "route": "Mushroom Garden is 3 maps from Henesys (Henesys → Henesys Hunting Ground I → A Hill West of Henesys  → Mushroom Garden).",
   "totalMaps": 31
  },
  "Pig": {
@@ -1174,7 +1164,7 @@
    {
     "area": "Hidden Street",
     "map": "Dangerous Valley II",
-    "spawns": 17
+    "spawns": 15
    }
   ],
   "route": "Dangerous Valley II is 3 maps from Perion (Perion → Deep Valley I → Dangerous Valley → Dangerous Valley II).",
@@ -1287,6 +1277,16 @@
   ],
   "route": "Excavation Site III is 8 maps from Ellinia (Ellinia → The Field Up North of Ellinia → The Tree That Grew I → The Forest North of Ellinia → East Domain of Perion → Rocky Road III → Excavation Site I → Excavation Site II → Excavation Site III).",
   "totalMaps": 2
+ },
+ "Rotten Mushmom": {
+  "maps": [
+   {
+    "area": "Hidden Street",
+    "map": "Someone Else's Grave",
+    "spawns": 1
+   }
+  ],
+  "totalMaps": 1
  },
  "Shroom": {
   "maps": [
@@ -1513,17 +1513,22 @@
   "maps": [
    {
     "area": "Victoria Road",
-    "map": "Golem's Temple III",
+    "map": "Golem's Temple I",
     "spawns": 10
    },
    {
     "area": "Victoria Road",
-    "map": "The Entrance of Golem's Temple",
+    "map": "Golem's Temple III",
+    "spawns": 10
+   },
+   {
+    "area": "Hidden Street",
+    "map": "The Breathing Rock",
     "spawns": 9
    },
    {
     "area": "Victoria Road",
-    "map": "Golem's Temple I",
+    "map": "The Entrance of Golem's Temple",
     "spawns": 9
    },
    {
@@ -1537,17 +1542,12 @@
     "spawns": 7
    },
    {
-    "area": "Hidden Street",
-    "map": "The Breathing Rock",
-    "spawns": 4
-   },
-   {
     "area": "Warning Street",
     "map": "Henesys Dungeon Entrance",
     "spawns": 3
    }
   ],
-  "route": "Golem's Temple III is 5 maps from Henesys (Henesys → The Road to the Dungeon → Henesys Dungeon Entrance → The Breathing Rock → The Entrance of Golem's Temple → Golem's Temple III).",
+  "route": "Golem's Temple I is 5 maps from Henesys (Henesys → The Road to the Dungeon → Henesys Dungeon Entrance → The Breathing Rock → The Entrance of Golem's Temple → Golem's Temple I).",
   "totalMaps": 7
  },
  "Stump": {
@@ -1617,7 +1617,7 @@
    {
     "area": "Dungeon",
     "map": "Sanctuary Entrance II",
-    "spawns": 4
+    "spawns": 3
    },
    {
     "area": "Dungeon",
@@ -1638,7 +1638,7 @@
    {
     "area": "Dungeon",
     "map": "Sanctuary Entrance IV",
-    "spawns": 5
+    "spawns": 6
    },
    {
     "area": "Dungeon",
@@ -1654,17 +1654,17 @@
    {
     "area": "Florina Road",
     "map": "Hot Sand",
-    "spawns": 25
-   },
-   {
-    "area": "Hidden Street",
-    "map": "Lorang Lorang Lorang",
-    "spawns": 6
+    "spawns": 24
    },
    {
     "area": "Florina Road",
     "map": "Clang and Lorang",
     "spawns": 6
+   },
+   {
+    "area": "Hidden Street",
+    "map": "Lorang Lorang Lorang",
+    "spawns": 1
    }
   ],
   "route": "Hot Sand is 4 maps from Florina Beach (Florina Beach → A Look-Out Shed Around the Beach → Lorang Lorang → Lorang and Clang → Hot Sand).",
@@ -1721,16 +1721,16 @@
    {
     "area": "Dungeon",
     "map": "Wild Kargo's Area",
-    "spawns": 14
-   },
-   {
-    "area": "Dungeon",
-    "map": "Drake's Meal Table",
-    "spawns": 10
+    "spawns": 17
    },
    {
     "area": "Dungeon",
     "map": "The Tunnel That Lost Light II",
+    "spawns": 7
+   },
+   {
+    "area": "Dungeon",
+    "map": "Drake's Meal Table",
     "spawns": 7
    }
   ],
@@ -1825,10 +1825,15 @@
     "area": "Hidden Street",
     "map": "The Forest of Evil I",
     "spawns": 11
+   },
+   {
+    "area": "Hidden Street",
+    "map": "The Valley of Death",
+    "spawns": 7
    }
   ],
   "route": "Monkey Swamp III is 7 maps from Sleepywood (Sleepywood → Swampy Land in a Deep Forest → Deep Forest → Damp Tree-Forest → Dangerous Croko II → Monkey Swamp I → Monkey Swamp II → Monkey Swamp III).",
-  "totalMaps": 7
+  "totalMaps": 10
  },
  "Zombie Mushmom": {
   "maps": [
@@ -1885,6 +1890,6 @@
    }
   ],
   "route": "Ant Tunnel III is 3 maps from Sleepywood (Sleepywood → Ant Tunnel I → Ant Tunnel II → Ant Tunnel III).",
-  "totalMaps": 10
+  "totalMaps": 16
  }
 }

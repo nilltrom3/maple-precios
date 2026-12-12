@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-17T03:15:00.888470+00:00",
+ "updated_at": "2026-12-12T11:57:03.717190+00:00",
  "items": {
   "Gloves Attack Scroll: Intermediate": {
    "sub": "Scroll",
@@ -1655,10 +1655,6 @@
   },
   "Sapphire Earrings": {
    "sub": "Earring",
-   "type": "Equip"
-  },
-  "Silver / Black Stealer Pants": {
-   "sub": "Bottom",
    "type": "Equip"
   },
   "Marine Shadow Pants": {
@@ -4418,7 +4414,7 @@
    "type": "Equip"
   },
   "Coconut": {
-   "sub": "Monster Drop",
+   "sub": "Quest Item",
    "type": "Etc"
   },
   "Red Shark": {
